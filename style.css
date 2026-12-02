@@ -153,7 +153,7 @@ body {
   content: "02";
 }
 #works h2::before {
-  content: "03";
+  content: "04";
 }
 
 .section h2::before {
@@ -319,7 +319,7 @@ body {
 
 /* ===== Career（タイムライン） ===== */
 #career h2::before {
-  content: "04";
+  content: "03";
 }
 
 .career-lead {
