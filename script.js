@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 2. スクロールフェードインのアニメーション設定
   // フェードインさせたい要素を自動でターゲットに指定
-  const fadeTargets = document.querySelectorAll('#about > div, .skill-category, .work');
+  const fadeTargets = document.querySelectorAll('#about > div, .skill-category, .work, .career-item');
   
   fadeTargets.forEach(el => {
     el.classList.add('fade-in-el'); // CSSの初期状態クラスを付与
