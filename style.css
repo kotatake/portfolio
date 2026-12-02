@@ -132,6 +132,34 @@ body {
   margin-bottom: 20px;
 }
 
+/* プロフィール（旧About） */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0 0 32px;
+  padding: 16px 20px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 16px;
+}
+
+.profile-photo {
+  flex-shrink: 0;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 15px;
+  color: #444;
+  line-height: 1.9;
+}
+
 .section {
   padding: 120px 16px;
 }
@@ -146,14 +174,11 @@ body {
   position: relative;
 }
 
-#about h2::before {
+#skills h2::before {
   content: "01";
 }
-#skills h2::before {
-  content: "02";
-}
 #works h2::before {
-  content: "04";
+  content: "03";
 }
 
 .section h2::before {
@@ -166,12 +191,6 @@ body {
   font-style: italic;
   color: rgb(48 126 255 / 45%);
   letter-spacing: 0;
-}
-
-#about p {
-  text-align: center;
-  font-size: 16px;
-  margin-bottom: 12px;
 }
 
 .skill-container {
@@ -319,7 +338,7 @@ body {
 
 /* ===== Career（タイムライン） ===== */
 #career h2::before {
-  content: "03";
+  content: "02";
 }
 
 .career-lead {
@@ -465,6 +484,17 @@ body {
   }
   .header {
     padding: 15px 0;
+  }
+  .profile {
+    gap: 14px;
+    padding: 14px;
+  }
+  .profile-photo {
+    width: 72px;
+    height: 72px;
+  }
+  .profile-info {
+    font-size: 13px;
   }
   .header h1 {
     font-size: 16px;
